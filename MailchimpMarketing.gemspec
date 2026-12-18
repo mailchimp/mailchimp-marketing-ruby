@@ -22,9 +22,17 @@ Gem::Specification.new do |s|
   s.authors     = ["Mailchimp"]
   s.email       = ["apihelp@mailchimp.com"]
   s.homepage    = "https://github.com/mailchimp/mailchimp-client-lib-codegen"
-  s.summary     = "Mailchimp Marketing API Ruby Gem"
-  s.description = "The official Ruby client library for the Mailchimp Marketing API"
+  s.summary     = "This gem has been deprecated. Please migrate to mailchimp-marketing."
+  s.description = "This gem has been deprecated. Please migrate to mailchimp-marketing."
   s.license     = 'Apache-2.0'
+  s.post_install_message = <<~MSG
+    MailchimpMarketing has been deprecated and won't receive updates.
+    Please migrate to the mailchimp-marketing gem:
+
+      gem install mailchimp-marketing
+
+    See https://github.com/mailchimp/mailchimp-marketing-ruby-sdk for usage.
+  MSG
   s.required_ruby_version = ">= 1.9"
 
   s.add_runtime_dependency 'excon', '>= 0.76.0', '<1'

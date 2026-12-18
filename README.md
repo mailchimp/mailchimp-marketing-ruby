@@ -6,7 +6,14 @@
 
 # Mailchimp Marketing — Ruby
 
-The official Ruby client library for the Mailchimp Marketing API
+> [!WARNING]
+> This library is no longer maintained and won't receive updates. Use the new Mailchimp Marketing SDK, `mailchimp-marketing`, instead. Its source is in [mailchimp/mailchimp-marketing-ruby-sdk](https://github.com/mailchimp/mailchimp-marketing-ruby-sdk).
+>
+> ```shell
+> gem install mailchimp-marketing
+> ```
+>
+> The new SDK has a different API from this library, so moving to it means updating your code. See its [README](https://github.com/mailchimp/mailchimp-marketing-ruby-sdk#readme) and the [package page](https://rubygems.org/gems/mailchimp-marketing) for usage.
 
 ## Installation
 
@@ -26,8 +33,8 @@ gem 'MailchimpMarketing', :git => 'https://github.com/mailchimp/mailchimp-market
 
 ```shell
 gem build MailchimpMarketing.gemspec
-gem install ./MailchimpMarketing-3.0.80.gem
-gem 'MailchimpMarketing', '~> 3.0.80'
+gem install ./MailchimpMarketing-3.0.81.gem
+gem 'MailchimpMarketing', '~> 3.0.81'
 ```
 
 ## Quick Start
