@@ -33,8 +33,8 @@ gem 'MailchimpMarketing', :git => 'https://github.com/mailchimp/mailchimp-market
 
 ```shell
 gem build MailchimpMarketing.gemspec
-gem install ./MailchimpMarketing-3.0.80.gem
-gem 'MailchimpMarketing', '~> 3.0.80'
+gem install ./MailchimpMarketing-3.0.81.gem
+gem 'MailchimpMarketing', '~> 3.0.81'
 ```
 
 ## Quick Start
